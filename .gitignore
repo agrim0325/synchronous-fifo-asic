@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+.venv312/
+runs/
+*.log
+
+baseline_20ns/
+
+final_5p5ns/*
+!final_5p5ns/gds/
+final_5p5ns/gds/*
+!final_5p5ns/gds/sync_fifo.gds
+!final_5p5ns/metrics.json
+!final_5p5ns/metrics.csv
