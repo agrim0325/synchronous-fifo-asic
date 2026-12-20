@@ -120,10 +120,6 @@ PPA comparison:
 
 The reported results are tool-derived implementation estimates, not measurements from fabricated silicon. Timing checks use OpenLane-generated constraints. Chip-level IR-drop modeling is limited because explicit power-source locations are not provided.
 
-## Reference
-
-The initial project concept was inspired by an existing synchronous FIFO RTL-to-GDSII repository: https://github.com/Prachi-1511/synchronous-fifo. The RTL, verification, implementation runs and optimization experiments in this project were developed separately.
-
 ## Final GDSII Layout
 
-![Final ASIC layout](layout.png)
+![Final ASIC layout](layout.jpg)
